@@ -5,7 +5,7 @@ import com.demo.domain.Order;
 public class OrderService {
 
     private static OrderService instance;
-    private EmailService emailService;
+    private final EmailService emailService;
 
     public static OrderService getInstance() {
         if (instance == null) {
